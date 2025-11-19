@@ -1,0 +1,109 @@
+User Stories et Avancement
+
+US1 : Gérer les établissements
+Description : L'administrateur doit pouvoir ajouter, modifier ou supprimer des établissements via une interface sécurisée.
+Statut :
+Fait : Interface sécurisée pour l'administrateur, ajout/modification/suppression des établissements.
+À faire : Vérifier la sécurité et les tests unitaires.
+
+US2 : Gérer les gérants
+Description : L'administrateur doit pouvoir gérer les gérants des hôtels (créer, modifier, supprimer).
+Statut :
+Fait : Interface sécurisée pour l'administrateur, ajout/modification/suppression des gérants.
+À faire : Vérifier la sécurité et les tests unitaires.
+
+US3 : Gérer les suites
+Description : Les gérants doivent pouvoir ajouter des suites avec des détails complets (titre, image, description, prix).
+Statut :
+Fait : Interface pour les gérants, ajout/modification/suppression des suites.
+À faire : Vérifier la sécurité et les tests unitaires.
+
+US4 : Consulter les établissements et les suites
+Description : Les clients doivent voir une liste des établissements avec des pages dédiées pour chaque suite.
+Statut :
+Fait : Liste des établissements et pages dédiées pour chaque suite.
+À faire : Améliorer l'interface utilisateur et les tests unitaires.
+
+US5 : Réserver une suite
+Description : Le système doit vérifier la disponibilité avant de confirmer la réservation.
+Statut :
+Fait : Système de réservation avec vérification de la disponibilité.
+À faire : Tests unitaires et intégration.
+
+US6 : Voir et annuler ses réservations
+Description : Les clients peuvent voir une liste de leurs réservations et annuler celles qui respectent la politique d'annulation.
+Statut :
+Fait : Liste des réservations et fonctionnalité d'annulation.
+À faire : Vérifier la sécurité et les tests unitaires.
+
+US7 : Contacter un établissement
+Description : Un formulaire de contact doit être disponible et envoyer les messages à l'administrateur.
+Statut :
+Fait : Formulaire de contact.
+À faire : Intégration de l'envoi de messages et tests unitaires.
+
+Gestion de Projet
+Priorisation des User Stories
+Haute : US1, US2, US5
+Moyenne : US3, US4, US6
+Basse : US7
+
+
+
+Charte Graphique
+À faire : Définir la palette de couleurs et les polices d'écriture, créer les wireframes.
+
+Développement
+Framework
+Fait : Installation d'un framework NEXT.JS.
+
+Diagramme UML
+À faire : Réalisation d'un diagramme de cas d'utilisation.
+
+Base de données
+Fait : Définition de la structure de la base de données avec la méthode MERISE (MCD, MLD, MPD).
+OU Gestion DATA CRM sur SANITY.
+
+Développement des fonctionnalités
+En cours : Implémentation basée sur les User Stories et les critères d'acceptation.
+
+Documentation
+README.md
+À faire : Instructions pour déployer l'application localement et informations pour créer un compte administrateur.
+
+Documentation technique
+À faire : Un fichier PDF regroupant les réflexions sur les technologies choisies, les diagrammes MERISE, et le diagramme de cas d'utilisation.
+
+Livrables
+Lien du dépôt GitHub public
+À faire : Contenant le code de l’application.
+
+Lien vers le board GitHub Project
+À faire : Organiser les User Stories avec des colonnes "To Do", "In Progress", "Done".
+
+Fichier README.md
+À faire : Pour l’installation en local.
+
+Documentation technique en PDF
+À faire : Comprenant le fonctionnement du site.
+
+Charte graphique en PDF
+À faire : Avec la palette de couleurs, les polices d’écriture, et les wireframes.
+
+Modalités d'Évaluation
+À faire : Présentation individuelle de l’application web et démonstration des fonctionnalités devant le formateur.
+
+Critères de Performance
+À faire : Qualité et fiabilité de l’application, respect des fonctionnalités décrites dans les User Stories, facilité d’utilisation de l’application, respect des bonnes pratiques de développement, cohérence visuelle avec la charte graphique, versionnement régulier et atomique du projet.
+
+Ressources
+À faire : Générateur de palettes de couleur, générateur de polices d'écriture.
+
+Résumé des Tâches à Faire
+Tests unitaires et intégration pour toutes les fonctionnalités.
+Vérification de la sécurité pour toutes les interfaces.
+Définir la charte graphique (palette de couleurs, polices d'écriture, wireframes).
+Réaliser le diagramme UML et les diagrammes MERISE.
+Compléter la documentation (README.md, documentation technique en PDF).
+Organiser le board GitHub Project.
+Préparer la présentation individuelle et la démonstration des fonctionnalités.
